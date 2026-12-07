@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varvara Nazarenko · Machine Learning Research</title>
+  <meta name="description" content="Varvara Nazarenko — machine learning researcher. Spectral representations and what they actually tell us. WiML poster at NeurIPS 2026 Paris.">
+  <link rel="canonical" href="https://fletchik.github.io/">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fletchik.github.io/">
+  <meta property="og:title" content="Varvara Nazarenko · Machine Learning Research">
+  <meta property="og:description" content="Spectral representation learning. WiML poster at NeurIPS 2026 Paris, 10 December.">
+  <meta property="og:image" content="https://fletchik.github.io/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css?v=32">
+  <script defer src="motion.js?v=32"></script>
+</head>
+<body>
+  <canvas class="backdrop" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="header-bar">
+    <header class="header page">
+      <nav aria-label="Main navigation">
+        <a href="#papers">papers</a>
+        <a href="#experience">experience</a>
+        <a href="#skills">skills &amp; interests</a>
+        <a href="#education">education</a>
+        <a href="#about">about</a>
+      </nav>
+    </header>
+  </div>
+
+  <main class="page" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="intro">
+      <img class="portrait" src="profile.jpg" alt="Varvara Nazarenko" width="168" height="168">
+      <div class="intro">
+        <h1 id="intro">varvara nazarenko<span>.</span></h1>
+        <p class="intro-caption">ML Researcher</p>
+        <div class="intro-links">
+          <a href="resume.pdf">cv <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/varuuu/">linkedin <span aria-hidden="true">↗</span></a>
+          <a href="mailto:varunaza@gmail.com">email <span aria-hidden="true">↗</span></a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=aReLUfsAAAAJ">scholar <span aria-hidden="true">↗</span></a>
+          <!-- github parked for now
+          <a href="https://github.com/fletchik">github <span aria-hidden="true">↗</span></a>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Poster number goes in the line below once it is assigned. -->
+    <p class="now" id="paris"><span class="now-dot" aria-hidden="true"></span><span><time datetime="2026-12-10">10 Dec</time> · NeurIPS Paris · <a href="https://www.wiml.org/events/wiml-workshop-neurips-2026-%7C-paris-france">WiML</a> · 17:00 presenting poster</span></p>
+
+    <section class="work" id="papers" aria-labelledby="papers-title">
+      <h2 class="section-title" id="papers-title">papers<span>.</span></h2>
+      <div class="cards">
+        <article class="card">
+          <div class="sheet-front">
+            <div class="card-head"><span>wiml @ neurips</span><span>2026</span></div>
+            <div class="card-body">
+              <h3>A Flat Curve Means Two Opposite Things</h3>
+              <p>When accuracy barely moves across loss weights, a single model could be performing well at each weight or settling for a compromise. How can we tell?</p>
+              <div class="card-links">
+                <button class="staple" type="button" aria-expanded="false" aria-controls="abstract-flat" hidden>
+                  <svg class="clip-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20.7 10.3 11.5 19.5a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.9-2.9l8.5-8.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  abstract<span class="visually-hidden"> of A Flat Curve Means Two Opposite Things</span>
+                </button>
+                <a href="https://openreview.net/forum?id=CvG8qrNCbc">openreview</a>
+                <a href="#paris">poster</a>
+              </div>
+            </div>
+          </div>
+          <div class="sheet-under" id="abstract-flat">
+            <div class="abstract">
+              <p class="abstract-label">abstract</p>
+              <p>Loss-conditional training promises one network that covers every trade-off. We show a flat response curve is equally consistent with a network that adapted to all of them and with one that ignored the conditioning, and give a cheap check that separates the two. On Two Moons a properly conditioned network reaches 95% against 81% at the smallest penalty.</p>
+              <p class="coauthors">co-authors: <a class="person" href="https://www.linkedin.com/in/annalazarevamle/">Anna Lazareva</a>, <a class="person" href="https://www.linkedin.com/in/alexander-tarakanov-31145b48/">Alexander Tarakanov</a></p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="sheet-front">
+            <div class="card-head"><span>ai4physics @ icml</span><span>2026</span></div>
+            <div class="card-body">
+              <h3>PIEFS</h3>
+              <p>Networks learn spectral coordinates with a learnable metric, so the embedding extends to new points without rebuilding a graph.</p>
+              <div class="card-links">
+                <button class="staple" type="button" aria-expanded="false" aria-controls="abstract-piefs" hidden>
+                  <svg class="clip-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20.7 10.3 11.5 19.5a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.9-2.9l8.5-8.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  abstract<span class="visually-hidden"> of PIEFS</span>
+                </button>
+                <a href="https://arxiv.org/abs/2607.03692">arxiv</a>
+                <a href="piefs-poster.pdf">poster</a>
+              </div>
+            </div>
+          </div>
+          <div class="sheet-under" id="abstract-piefs">
+            <div class="abstract">
+              <p class="abstract-label">abstract</p>
+              <p>Eigenfunction features are learned through a Dirichlet energy with a learnable metric, so the coordinates become a function you can evaluate on unseen points instead of a graph you rebuild. Without labels it beats NeuralEF on MNIST, 89.9% against 82.5%, and on CIFAR-10 embeddings, 79.8% against 76.1%.</p>
+              <p class="coauthors">co-authors: <a class="person" href="https://www.linkedin.com/in/tlidzhiev/">Timur Lidzhiev</a>, <a class="person" href="https://www.linkedin.com/in/alexander-tarakanov-31145b48/">Alexander Tarakanov</a></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="work" id="experience" aria-labelledby="experience-title">
+      <h2 class="section-title" id="experience-title">experience<span>.</span></h2>
+      <ol class="entries">
+        <li class="entry">
+          <p class="entry-when">aug 2025 — now</p>
+          <div class="entry-body">
+            <h3>Junior research assistant</h3>
+            <p><span class="hl">HSE University</span>. Working with <a href="https://scholar.google.com/citations?user=ojshPuIAAAAJ&amp;hl=en">PhD Alexander Tarakanov</a>.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="entry-when">jul 2025 — now</p>
+          <div class="entry-body">
+            <h3>ML and data analyst, pricing and market intelligence</h3>
+            <p>Under NDA. I build the models and do the analysis behind pricing: weighted price and liquidity indices over roughly 30 GB of multi-source data, their methodology agreed with the Head of Pricing, and the segmentation and anomaly detection analysts use daily.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="entry-when">2024 — 2025</p>
+          <div class="entry-body">
+            <h3>ML research intern, computational biology</h3>
+            <p>Institute of Bioorganic Chemistry. 1.9K miRNAs from 59K mRNA features across ten TCGA cohorts; pooling cohorts helped, some targets stayed stubborn.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <h2 class="section-title" id="skills-title">skills &amp; interests<span>.</span></h2>
+      <div class="chip-group">
+        <p class="chip-label" id="chips-tech">technical</p>
+        <ul class="chips" aria-labelledby="chips-tech">
+          <li>Python</li><li>C++</li><li>SQL</li>
+          <li>PyTorch</li><li>scikit-learn</li><li>NumPy</li><li>pandas</li>
+        </ul>
+        <ul class="chips chips-row2" aria-label="Tools and infrastructure">
+          <li>PostgreSQL</li><li>Docker</li><li>Git</li><li>Hydra</li><li>Weights &amp; Biases</li>
+        </ul>
+      </div>
+      <div class="chip-group">
+        <p class="chip-label" id="chips-research">research</p>
+        <ul class="chips chips-research" aria-labelledby="chips-research">
+          <li>spectral methods</li><li>graph Laplacians</li><li>representation learning</li>
+          <li>physics-informed learning</li>
+        </ul>
+        <ul class="chips chips-research" aria-label="Research interests, continued">
+          <li>geometry in ML</li><li>statistics in ML</li>
+        </ul>
+      </div>
+      <div class="chip-group">
+        <p class="chip-label" id="chips-lang">languages</p>
+        <div class="lang-row">
+          <ul class="chips chips-languages" aria-labelledby="chips-lang">
+            <li>English</li><li>Russian</li>
+          </ul>
+          <ul class="chips chips-languages chips-wip" aria-label="Basic languages">
+            <li>Italian</li><li>French</li><li>Hebrew</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="education" id="education" aria-labelledby="education-title">
+      <h2 class="section-title" id="education-title">education<span>.</span></h2>
+      <ol class="entries">
+        <li class="entry">
+          <p class="entry-when">2022 — 2026</p>
+          <div class="entry-body">
+            <h3>BSc in Applied Mathematics and Information Science</h3>
+            <p><span class="hl">HSE University</span>, machine learning track. Thesis on eigenfunctions of differential operators, graded 10/10, which became PIEFS.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="entry-when">before</p>
+          <div class="entry-body">
+            <h3>Physics track</h3>
+            <p>A secondary programme run together with the Institute of Applied Physics, RAS.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title">about<span>.</span></h2>
+      <div class="about-copy">
+        <p>Based in Haifa. I came to ML from physics. Now I study eigenfunctions, geometry, and what learned embeddings capture.</p>
+        <p>I work in research and industry, and the two keep correcting each other.</p>
+        <p>Outside that I run 10K+ weekly, read slowly, and mostly listen to Depeche Mode.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer page">
+    <a class="footer-email" href="mailto:varunaza@gmail.com">varunaza@gmail.com</a>
+    <nav class="footer-icons" aria-label="Contact links">
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=aReLUfsAAAAJ" aria-label="Google Scholar">
+        <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 1.2.6 5.1 8 9 15.4 5.1 8 1.2Z"/><path fill="none" stroke="currentColor" stroke-width="1.5" d="M3.6 7.3v3.2c0 1.5 1.97 2.7 4.4 2.7s4.4-1.2 4.4-2.7V7.3"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/varuuu/" aria-label="LinkedIn">
+        <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.4 1.6a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6ZM1.9 6.5h3v7.9h-3V6.5Zm5 0h2.87v1.08h.04c.4-.72 1.38-1.48 2.83-1.48 3.03 0 3.59 1.87 3.59 4.3v4h-3v-3.55c0-.85-.02-1.94-1.25-1.94-1.25 0-1.44.9-1.44 1.88v3.61h-3V6.5Z"/></svg>
+      </a>
+    </nav>
+  </footer>
+
+</body>
+</html>
